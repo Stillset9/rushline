@@ -17,7 +17,7 @@
   <body>
     <main>
       <h1>CalmaWeb</h1>
-      <p class="meta">Última actualización / Last updated: 23 Oct 2026 · v1.4.1</p>
+      <p class="meta">Última actualización / Last updated: 29 Dec 2026 · v1.4.2</p>
       <nav><a href="#es">Español</a><a href="#en">English</a></nav>
 
       <section id="es">
@@ -32,14 +32,15 @@
           <li>si la protección está activada o pausada;</li>
           <li>la lista de sitios donde vos pausaste el bloqueo;</li>
           <li>qué listas están activadas y cuándo se actualizaron por última vez;</li>
+          <li>el color del panel (violeta, azul, turquesa, rosa o ámbar);</li>
           <li>una copia local de reglas cosméticas nuevas traídas con la actualización de listas (si cabe en el almacenamiento).</li>
         </ul>
         <p>El número del icono y del panel es <strong>por pestaña</strong>: cuenta lo detenido en esa página y se reinicia al navegar. No se guarda un total histórico. Podés borrar todo desinstalando la extensión.</p>
         <h3>Permisos</h3>
         <ul>
           <li><strong>declarativeNetRequest</strong>: bloquear solicitudes de anuncios y rastreadores con las reglas incluidas de EasyList y de la lista española, permitir un sitio que vos pausás, y mostrar en el icono cuántas se detuvieron en la pestaña actual (contador de Chrome por pestaña; no usa el permiso de historial).</li>
-          <li><strong>storage</strong>: guardar en tu equipo el estado, los sitios pausados, las listas activas y la última actualización.</li>
-          <li><strong>activeTab</strong>: al abrir el panel, leer la dirección de la pestaña actual para pausar ese sitio. No lee el resto de las pestañas en segundo plano.</li>
+          <li><strong>storage</strong>: guardar en tu equipo el estado, los sitios pausados, las listas activas, la última actualización y el color del panel.</li>
+          <li><strong>activeTab</strong>: al abrir el panel, leer la dirección de la pestaña actual para pausar ese sitio y mostrar el mismo recuento que el icono. No lee el resto de las pestañas en segundo plano.</li>
           <li><strong>alarms</strong>: despertar la extensión cerca de una vez por día para actualizar las listas públicas.</li>
           <li><strong>Acceso de host, solo para las listas</strong> (<code>https://easylist-downloads.adblockplus.org/*</code> y <code>https://easylist.to/*</code>): únicamente para descargar los archivos públicos de EasyList y de la lista española. No se usa para leer las páginas que visitás.</li>
           <li><strong>Sin acceso a todos los sitios.</strong> El manifiesto no pide <code>&lt;all_urls&gt;</code> ni <code>declarativeNetRequestFeedback</code>. Los scripts de contenido corren dentro de las páginas http y https para ocultar anuncios y banners, frenar ventanas emergentes de publicidad y actuar sobre anuncios de video. No leen ni envían tu historial.</li>
@@ -62,14 +63,15 @@
           <li>whether protection is on or paused;</li>
           <li>the list of sites where you paused blocking;</li>
           <li>which lists are enabled and when they were last updated;</li>
+          <li>the panel color (violet, blue, teal, pink or amber);</li>
           <li>a local copy of any new cosmetic rules brought in with a list update (if it fits in storage).</li>
         </ul>
         <p>The number on the icon and in the popup is <strong>per tab</strong>: it counts what was stopped on that page and resets when you navigate. No all-time total is stored. Uninstalling the extension deletes all of it.</p>
         <h3>Permissions</h3>
         <ul>
           <li><strong>declarativeNetRequest</strong>: block ad and tracker requests with the bundled EasyList and EasyList Spanish rules, allow a site you pause, and show on the icon how many were stopped on the current tab (Chrome's per-tab action count; no browsing-history permission).</li>
-          <li><strong>storage</strong>: save on your device the on/off state, paused sites, which lists are enabled and the last update time.</li>
-          <li><strong>activeTab</strong>: when you open the popup, read the current tab's address so you can pause that site. It does not read other tabs in the background.</li>
+          <li><strong>storage</strong>: save on your device the on/off state, paused sites, which lists are enabled, the last update time and the panel color.</li>
+          <li><strong>activeTab</strong>: when you open the popup, read the current tab's address so you can pause that site and show the same count as the icon. It does not read other tabs in the background.</li>
           <li><strong>alarms</strong>: wake the extension about once a day to refresh the public filter lists.</li>
           <li><strong>Host access, filter lists only</strong> (<code>https://easylist-downloads.adblockplus.org/*</code> and <code>https://easylist.to/*</code>): used solely to download the public EasyList and EasyList Spanish files. Not used to read pages you visit.</li>
           <li><strong>No access to all sites.</strong> The manifest does not request <code>&lt;all_urls&gt;</code> or <code>declarativeNetRequestFeedback</code>. Content scripts run inside http and https pages to hide ads and banners, stop ad popups and act on video ads. They do not read or upload your history.</li>
